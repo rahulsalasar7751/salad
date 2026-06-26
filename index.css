@@ -1,0 +1,323 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Ubuntu', sans-serif;
+        
+}
+.navbar .dropdown-toggle {
+    color: #000000 !important;
+    font-weight: 700;
+}
+.navbar .dropdown-toggle:hover {
+    color: orangered !important;
+}
+.dropdown-menu {
+    background-color: #0abf53 !important;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.dropdown-item {
+    color: white !important;
+    padding: 10px 10px;
+    transition: 0.3s;
+}
+.dropdown-item:hover {
+    background-color: #087f3a !important; 
+    color: white !important;
+    padding-left: 25px;
+}
+.dropdown-divider {
+    background-color: rgba(255,255,255,0.3);
+}
+.navbar{
+    transition: background-color 1s ease;
+    background-color: #2a8b5c;
+    box-shadow: 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+.fa-spoon {
+    transform: rotate(-45deg) !important;
+    display: inline-block;
+    color: orangered;
+}
+.navbar-brand
+{
+    font-weight: bold;
+    font-size: 40px !important;
+}
+.nav-link{
+    font-weight: 700;
+}
+.nav-link:hover{
+    color: orangered !important;
+    transition: .03;
+}
+.collapse ul{
+    gap: 20px;
+}
+.two{
+    transition: background-color 1s ease;
+    background-color: #2a8b5c;
+}
+.two-one h1 strong{
+    font-size: 80px !important;
+}
+.two-one h1{
+    font-size: 60px;
+}
+.two-one p{
+    font-size: 20px;
+    color: white;
+}
+#hello{
+    background-color: orangered;
+    padding: 6px 10px;
+    border-radius: 20px;
+    border: none;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+}
+.two-two{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.two-one{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.hari img {
+    animation: rotatePlate 8s linear infinite;
+}
+
+@keyframes rotatePlate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+    .hari img {
+        animation: rotatePlate 12s linear infinite;
+    }
+    .threeoneimgtwo{
+        position: unset;
+    }
+}
+.threeoneimgtwo{
+    position: absolute;
+    top: 20px;
+    right: 0px;
+}
+.threeoneimgtwo img{
+    border-radius: 20px;
+}
+.threeoneimgone img{
+    border-radius: 20px;
+    border: 6px white solid;
+}
+.threetwoone{
+    font-size: 30px;
+}
+.threetwotwo{
+    font-weight: 600;
+    font-size: 50px;
+}
+.threetwotwo span{
+    color: orangered;
+}
+.threetwothree{
+    font-style: italic;
+}
+.heading-polular{
+    text-align: center;
+}
+.heading-polular h1{
+    font-size: 44px;
+    font-weight: bold;
+}
+.heading-polular h1 span{
+    color: orangered;
+}
+.herry{
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    position: relative;
+}
+.salad-img{
+    text-align: center !important;
+}
+.salad-img img{
+    border-radius: 50%;
+    position: relative;
+    z-index: 1;
+}
+.salad-content h5{
+    font-weight: bold;
+}
+.salad-content h5:hover{
+    color: orangered;
+    transition: 1s;
+}
+.salad-img::before{
+    content: '';
+    height: 200px;
+    width: 200px;
+    background-color: #8fd9b7;
+    position: absolute;
+    border-radius: 50%;
+    left: -20%;
+    top: -20%;
+}
+.herry:hover .salad-img::before{
+    background-color: orangered;
+      width: 250px;
+      height: 250px;
+      transition: all 0.5s ease;
+    }
+
+.herry{
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    position: relative;
+    background-color: white;
+    border-radius: 12px;
+}
+
+/* bottom right triangle */
+.herry::after{
+    content: "";
+    position: absolute;
+    right: -80px;
+    bottom: -80px;
+
+    width: 0;
+    height: 0;
+
+    border-left: 80px solid transparent;
+    border-bottom: 80px solid orangered;
+
+    transition: all 0.5s ease;
+}
+
+/* card par mouse aate hi triangle andar aayega */
+.herry:hover::after{
+    right: 0;
+    bottom: 0;
+}
+.poster h1{
+    font-weight: bold;
+    color: black;
+    font-size: 50px;
+}
+.poster h1 span{
+    color: orangered;
+}
+.heyman{
+     text-decoration: none;
+     color: white;
+     background-color: orangered;
+     font-size: 16px;
+     padding: 8px 18px;
+     border-radius: 20px;
+     font-weight: bold;
+}
+.heyman:hover {
+    background-color: #e04a2a;
+    transform: translateX(5px);
+}
+.menu{
+    background-color: #6affb1;
+    position: relative;
+    overflow: hidden;
+}
+.jaiho{
+    color: orangered;
+    font-size: 50px;
+}
+.shree h3{
+    font-weight: bold;
+}
+.radhe:hover h3{
+    color: green;
+    transition: 0.5s;
+}
+.radhe:hover .jaiho{
+    color: green;
+    transition: 0.5s;
+}
+.radhe:hover{
+    border: 2px gray solid;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+.gourav h1{
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.gourav h1 span{
+    color: orangered;
+}
+.gourav p{
+    margin-bottom: 20px;
+}
+.gourav a{
+    color: white;
+    text-decoration: none;
+    background-color: orangered;
+    font-weight: bold;
+    padding: 14px 40px;
+    border-radius: 20px;
+}
+.japy{
+    margin-bottom: 40px;
+}
+.krishna h1{
+    font-weight: bold;
+    color: black;
+}
+#jetha{
+    padding: 4px 80px 4px 20px;
+}
+#lal{
+    color: white;
+    background-color: orangered;
+    border: none;
+    padding: 6px;
+    border-radius: 0px 20px 20px 0px;
+}
+.ramram{
+    padding: 10px;
+}
+.ramram h3{
+    font-weight: bold;
+}
+.harihari{
+    padding: 6px;
+}
+.harihari h3{
+    font-weight: bold;
+}
+.pooja{
+    padding: 6px;
+}
+.mohanlal{
+    padding: 6px;
+}
+.pooja h3{
+    font-weight: bold;
+}
+.mohanlal h3{
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
